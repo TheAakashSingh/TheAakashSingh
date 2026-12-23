@@ -1,4 +1,4 @@
-<a href="https://singhjitech.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.jpg"><img src="assets/hero.webp" width="100%" alt="Aakash Singh in solid 3D letters, next to a four-layer stack: database, API, interface and a small robot agent on top"></picture></a>
+<a href="https://singhjitech.com"><img src="assets/hero.svg" width="100%" alt="Aakash Singh in snow-covered 3D letters at night. Santa flies past in a sleigh and drops gifts, beside a stack of database, API, interface and agent with a small robot on top"></a>
 
 I'm a full-stack engineer with 6+ years of experience and the founder of [SinghJi Tech](https://singhjitech.com), where we build AI agents and business software. I work across the whole product: database, API, interface, deployment and the AI in between.
 
@@ -47,7 +47,7 @@ Pull requests I have open on [Opensky](https://github.com/saadkamal/opensky), an
 
 ## Stack
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/keys-still.jpg"><img src="assets/keys.webp" width="100%" alt="A 3D keyboard with twelve keys: TypeScript, Python, React, Next.js, Node.js, .NET, Postgres, MongoDB, LLM agents, RAG, Docker and AWS"></picture>
+<img src="assets/keys.svg" width="100%" alt="A 3D keyboard with twelve keys: TypeScript, Python, React, Next.js, Node.js, .NET, Postgres, MongoDB, LLM agents, RAG, Docker and AWS">
 
 ## Work with me
 
