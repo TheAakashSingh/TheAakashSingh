@@ -1,30 +1,32 @@
-👋 Hi, I'm @TheAakashSingh!
+<a href="https://singhjitech.com"><img src="assets/header.svg" width="100%" alt="Aakash Singh, founder of SinghJi Tech. I build AI agents, full-stack products and RAG and LLM apps."></a>
 
-## About Me
-I'm a passionate MERN Stack Web Developer with a keen interest in coding and creating awesome web applications. I love working with cutting-edge technologies and exploring new frameworks to enhance my development skills.
+I'm a full-stack engineer with 6+ years of experience and the founder of [SinghJi Tech](https://singhjitech.com), where we build AI agents and business software. I work across the whole product: database, API, interface, deployment and the AI in between.
 
-## Tech Stack
-Here are some of the technologies I'm familiar with:
+**[Website](https://singhjitech.com)** · **[LinkedIn](https://www.linkedin.com/in/theaakashsingh/)** · **[official@singhjitech.com](mailto:official@singhjitech.com)**
 
-- **HTML:** The backbone of every web page, providing structure to your content.
-- **CSS:** The language that brings life to HTML elements, making your designs visually appealing.
-- **JavaScript:** The dynamic programming language that adds interactivity and functionality to web pages.
-- **React.js:** A popular JavaScript library for building user interfaces, enabling the creation of interactive and responsive frontends.
-- **Node.js:** A powerful JavaScript runtime that allows you to build scalable and server-side applications.
+## What I'm building
 
-## Projects
-I've worked on various projects using the above technologies, and you can find them in my repositories.
+**[DevMind](https://devmind.singhjitech.com)**: an AI coding agent for VS Code, Cursor and Windsurf. It plans a change, edits the files, runs your tests and shows every edit as a diff you keep or undo. You can also talk to it in Hindi or Hinglish.<br>
+[Install for VS Code](https://marketplace.visualstudio.com/items?itemName=singhji-tech.devmind-agent) · [Open VSX](https://open-vsx.org/extension/singhji-tech/devmind-agent) · [Extension code](https://github.com/TheAakashSingh/devmind-extension)
 
-## Currently Learning
-I am always looking to expand my knowledge and stay up-to-date with the latest advancements in web development. Currently, I'm focusing on improving my skills in django, more librries, and I'm open to new learning opportunities and challenges.
+**[SinghJi Nexus](https://nexus.singhjitech.com)**: an AI platform for logistics teams, covering transport, fleet, warehouse and finance.
 
-## Collaboration
-I'm enthusiastic about collaborating on exciting projects and contributing to open-source initiatives. If you're interested in working together, feel free to reach out to me.
+**[Skydive Linux](https://github.com/TheAakashSingh/skydive-linux)**: a local-first agent for Linux that asks before it acts. Independent project, in alpha.
 
-## Contact
-You can reach me through the following channels:
-- Email: aakaashskilldevelopment@gmail.com
-- LinkedIn:(https://www.linkedin.com/in/theaakashsingh)
-- Website:(https://aakashsingh.us/)
+**[Ready-to-Ship](https://github.com/TheAakashSingh/ready-to-ship)**: a command-line tool that checks a backend's environment, auth, API and security setup before you deploy.
 
-Feel free to explore my repositories and don't forget to leave a ⭐️ if you find something interesting! Happy coding! 😄
+## Open source
+
+Pull requests I have open on [Opensky](https://github.com/saadkamal/opensky), an open-source voice and screen agent for the desktop:
+
+- [#695](https://github.com/saadkamal/opensky/pull/695): actions failed when a provider left the call ID blank on later pieces of a streamed reply
+- [#664](https://github.com/saadkamal/opensky/pull/664): "open chrome" and "open settings" failed on Linux desktops such as Xfce
+- [#662](https://github.com/saadkamal/opensky/pull/662): corrections to the Hindi guide
+
+## Stack
+
+<img src="assets/stack.svg" width="100%" alt="TypeScript, Python, React, Next.js, Node.js, .NET, PostgreSQL, MongoDB, LLM agents, RAG, Docker and AWS">
+
+## Work with me
+
+If you have a workflow that needs an AI agent, or a product that needs building, email [official@singhjitech.com](mailto:official@singhjitech.com) with a few lines about it.
