@@ -39,11 +39,12 @@ A command-line tool that checks a backend&#39;s environment, auth, API and secur
 
 ## Open source
 
-Pull requests I have open on [Opensky](https://github.com/saadkamal/opensky), an open-source voice and screen agent for the desktop:
+I'm a contributor to [Opensky](https://github.com/saadkamal/opensky), an open-source voice and screen agent for the desktop. Two of my fixes shipped in [version 0.9.13](https://github.com/saadkamal/opensky/releases/tag/v0.9.13):
 
 - [#695](https://github.com/saadkamal/opensky/pull/695): actions failed when a provider left the call ID blank on later pieces of a streamed reply
 - [#664](https://github.com/saadkamal/opensky/pull/664): "open chrome" and "open settings" failed on Linux desktops such as Xfce
-- [#662](https://github.com/saadkamal/opensky/pull/662): corrections to the Hindi guide
+
+I also made [Blood सीखो](https://github.com/TheAakashSingh/blood-seekho), a free course that teaches the Blood programming language in Hindi and Hinglish. [Start learning](https://blood-seekho.vercel.app)
 
 ## Stack
 
